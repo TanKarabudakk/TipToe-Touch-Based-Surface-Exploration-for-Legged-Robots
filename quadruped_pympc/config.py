@@ -226,7 +226,150 @@ simulation_params = {
 
     'use_inertia_recomputation':   True,
 
-    'scene':                       'flat',  # flat, random_boxes, random_pyramids, perlin
+    'scene':                       'mud',  # flat, random_boxes, random_pyramids, perlin
+    'walkability_live_plot':       False,
+    'walkability_plot_interval':   200,
+    'walkability_live_figsize':    (9.0, 7.0),
+    'walkability_use_ml_lstm':     False, # if both false, threshold-based walkability is used
+    'walkability_use_ml_mlp':      False,
+    'walkability_ml_checkpoint':   None,
+    'autonomy_post_detect_walk':   0.20, # seconds of autonomy after a new surface is detected (can be changed)(needed so the robot touches the tip of surface)
+    'autonomy_turn_back_speed':    0.50,
+    'autonomy_turn_back_duration': 1.2,
+    'autonomy_walk_speed': 0.50,
+    # Default leg to use for manual scratch cycles ('FL','FR','RL','RR')
+    'scratch_leg':                'FR',
+    # Forward offset (meters) for scratch swing touchdown relative to lift-off
+    'scratch_forward_offset':     0.05,
+    # Disable terrain classification (unsupervised clustering) only
+    # wanted threshold-based walkability assessment
+    'terrain_classification_enabled': False,
+
+    'scripted_navigation_enabled': False,
+
+    'scripted_path': {
+        'enabled': 'auto',
+        'scene': 'playground',
+        # 'walk_speed': 0.32,
+        'walk_speed': 0.50,
+        'turn_speed': np.pi / 4,
+        'approach_radius': 0.75,
+        'arrival_tolerance': 0.25,
+        'pre_scratch_stance': 1.0,
+        'pre_scratch_trot': 0.6,
+        'repeat_scratch_stance': 0.2,
+        'post_scratch_hold': 0.5,
+        'detour_offset': 0.8,
+        'detour_forward': 0.9,
+        'yaw_gain': 2.2,
+        'slow_radius': 1.2,
+        'waypoints': [
+            {
+                'name': 'launch_mid',
+                'xy': [0.60, 0.00],
+                'approach_radius': 0.9,
+                'arrival_tolerance': 0.3,
+            },
+            {
+                'name': 'tile1_mid',
+                'xy': [1.20, 0.00],
+                'approach_radius': 0.9,
+                'arrival_tolerance': 0.28,
+                'requires_assessment': True,
+                'stance_duration': 1.2,
+                'post_result_hold': 0.4,
+                'metadata': {
+                    'surface': {
+                        'xy': [1.20, 0.55],
+                        'side': 'left',
+                        'touch_offset': 0.25,
+                        'walk_distance': 0.55,
+                    }
+                },
+            },
+            {
+                'name': 'mid_1_2',
+                'xy': [1.85, 0.00],
+                'approach_radius': 0.8,
+                'arrival_tolerance': 0.25,
+            },
+            {
+                'name': 'tile2_mid',
+                'xy': [2.55, 0.00],
+                'approach_radius': 0.9,
+                'arrival_tolerance': 0.28,
+                'requires_assessment': True,
+                'stance_duration': 1.2,
+                'post_result_hold': 0.4,
+                'metadata': {
+                    'surface': {
+                        'xy': [2.55, -0.55],
+                        'side': 'right',
+                        'touch_offset': 0.25,
+                        'walk_distance': 0.55,
+                    }
+                },
+            },
+            {
+                'name': 'mid_2_3',
+                'xy': [3.20, 0.00],
+                'approach_radius': 0.8,
+                'arrival_tolerance': 0.25,
+            },
+            {
+                'name': 'tile3_mid',
+                'xy': [3.90, 0.00],
+                'approach_radius': 0.9,
+                'arrival_tolerance': 0.28,
+                'requires_assessment': True,
+                'stance_duration': 1.2,
+                'post_result_hold': 0.4,
+                'metadata': {
+                    'surface': {
+                        'xy': [3.90, 0.55],
+                        'side': 'left',
+                        'touch_offset': 0.25,
+                        'walk_distance': 0.55,
+                    }
+                },
+            },
+            {
+                'name': 'mid_3_4',
+                'xy': [4.60, 0.00],
+                'approach_radius': 0.8,
+                'arrival_tolerance': 0.25,
+            },
+            {
+                'name': 'tile4_mid',
+                'xy': [5.25, 0.00],
+                'approach_radius': 0.9,
+                'arrival_tolerance': 0.28,
+                'requires_assessment': True,
+                'stance_duration': 1.2,
+                'post_result_hold': 0.4,
+                'metadata': {
+                    'surface': {
+                        'xy': [5.25, -0.55],
+                        'side': 'right',
+                        'touch_offset': 0.25,
+                        'walk_distance': 0.55,
+                    }
+                },
+            },
+            {
+                'name': 'finish_mid',
+                'xy': [6.40, 0.00],
+                'approach_radius': 0.9,
+                'arrival_tolerance': 0.3,
+            },
+            {
+                'name': 'beacon',
+                'xy': [8.40, 0.00],
+                'approach_radius': 1.0,
+                'arrival_tolerance': 0.4,
+            },
+        ],
+    },
 
     }
 # -----------------------------------------------------------------------

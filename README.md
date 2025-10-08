@@ -168,3 +168,4 @@ During the installation procedure, use the file **mamba_environment_ros2.yml**. 
 ## Maintainer
 
 This repository is maintained by [Giulio Turrisi](https://github.com/giulioturrisi) and [Daniel Ordonez](https://github.com/Danfoa).
+# TipToe-Touch-Based-Surface-Exploration-for-Legged-Robots

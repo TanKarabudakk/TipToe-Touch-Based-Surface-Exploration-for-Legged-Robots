@@ -1,0 +1,8 @@
+--- # Subcommands available inside sdformat.
+format: 1.0.0
+library_name: sdformat
+library_version: 14.8.0
+library_path: /home/tank/quad_pympc/Quadruped-PyMPC/installation/mamba/integrated_gpu/rune/lib/ruby/gz/cmdsdformat14
+commands:
+    - sdf   : Utilities for SDF files.
+---

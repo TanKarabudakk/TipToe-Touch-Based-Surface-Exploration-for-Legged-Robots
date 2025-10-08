@@ -20,7 +20,7 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 # Number of processes to run
 NUM_PROCESSES = 4
-NUM_EPISODES = 20
+NUM_EPISODES = 1
 NUM_SECONDS_EPISODE = 2
 REF_BASE_LIN_VEL=(-1.0, 1.0)
 REF_BASE_ANG_VEL=(-0.2, 0.2)

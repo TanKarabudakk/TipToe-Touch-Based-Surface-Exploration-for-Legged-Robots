@@ -80,9 +80,9 @@ if __name__ == "__main__":
 
 
     # And since we use the same names as QuadrupedEnv, we can get the group representations for free
-    from gym_quadruped.utils.quadruped_utils import configure_observation_space_representations
+    # from gym_quadruped.utils.quadruped_utils import configure_observation_space_representations
 
-    obs_reps = configure_observation_space_representations(robot_name=dataset.env_hparams["robot"], obs_names=obs_names)
+    # obs_reps = configure_observation_space_representations(robot_name=dataset.env_hparams["robot"], obs_names=obs_names)
 
-    for obs_name in obs_names:
-        print(f"Obs: {obs_name} \n Representation: {obs_reps[obs_name]}")
+    # for obs_name in obs_names:
+    #     print(f"Obs: {obs_name} \n Representation: {obs_reps[obs_name]}")

@@ -1,0 +1,9 @@
+prefix=/home/tank/quad_pympc/Quadruped-PyMPC/installation/mamba/integrated_gpu/rune
+exec_prefix=${prefix}
+includedir=${prefix}/include
+
+Name: CLI11
+Description: C++ command line parser
+Version: 2.5.0
+
+Cflags: -I${includedir}
