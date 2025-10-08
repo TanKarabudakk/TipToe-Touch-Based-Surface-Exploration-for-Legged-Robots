@@ -6,6 +6,11 @@
 
 
 ## Overview
+This specific code is a version of Quadruped-PyMPC project by iit-DSLLAB, repurposed for my Study Project. Below are initally my project, and then the README OF original project. To add this part of the project, just follow the steps below.
+
+**citataion:** Turrisi, G., Modugno, V., Amatucci, L., Kanoulas, D., & Semini, C. (2024). On the Benefits of GPU Sample-Based Stochastic Predictive Controllers for Legged Locomotion. In 2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) (pp. 13757-13764).
+
+## Overview
 This repo contains a model predictive controller based on the **single rigid body model** and written in **Python**. It comes in two flavours: gradient-based via [acados](https://github.com/acados/acados) or sampling-based via [jax](https://github.com/google/jax). The controller is tested on real robots and is compatible with [Mujoco](https://mujoco.org/). 
 
 
